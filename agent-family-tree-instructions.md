@@ -284,7 +284,7 @@ Tested on a real merge candidate: a woman appeared under a maiden name in her ch
 
 - The memorial alias looked like corroboration but was not. The memorial derived from the same death record the merge rested on, so it added no independent weight.
 - Independent censuses contradicted the merge: the two women were born about six years apart in different states, and the named fathers' birthplaces disagreed across the records.
-- Verdict: not proven, and the earlier "supported" call had to be publicly corrected in the research thread.
+- Verdict: not proven, and the earlier "supported" call had to be corrected in the open.
 
 Lesson: before merging two name variants, list every piece of evidence and mark which record each derives from. If two matches trace to one record, there is one piece of evidence, not two. A wrong merge is worse than a slow one; correct it in the open.
 
